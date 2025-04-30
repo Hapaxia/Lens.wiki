@@ -174,7 +174,10 @@ To set the uniform for heights and colors in SFML, you'll need to use `setUnifor
 
 
 
+
 ## Note
+> IMPORTANT: to use the shaders with text, the texture must not be disabled.
+
 Lens is published under the zlib [licence][Licence].  
 Lens is designed for use with [SFML] version 3 but will likely be compatible with older versions.
 
