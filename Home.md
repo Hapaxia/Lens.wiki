@@ -162,10 +162,12 @@ Both contrast and brightness increases the amount if above zero and decreases am
   an array of colors to use at each step (each given height)
 
 A fragment shader that applies a gradient with multiple steps by multiplying the color with the current color (either the color-multiplied texture or just the color).  
+> The window (or other render target) height _must_ be provided!
+
 If useTexture is true, the texture is used otherwise the color is used only, allowing non-textured objects to be used as well.
 The numberOfSteps is the number of steps provided in the gradient. This should match the number of heights and the number of colors provided.  
 > The number of heights and the number of colors must be equal or greater; it's not required to be exactly equal.  
-To set the uniform for heights and colors, you'll need SFML's `setUniformArray`.
+To set the uniform for heights and colors in SFML, you'll need to use `setUniformArray`.
 
 
 
